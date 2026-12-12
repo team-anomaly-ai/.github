@@ -1,4 +1,4 @@
-# Team Anomaly
+# Team_Anomaly
 
 We build **Shetu** (সেতু, "bridge"): an AI copilot that keeps a job safe while its owner is on a planned leave, such as maternity leave.
 
