@@ -31,7 +31,7 @@ Every long leave raises two worries: will the work get done, and will the job st
 |---|---|
 | <img src="https://raw.githubusercontent.com/team-anomaly-ai/shetu-congress/main/docs/images/overview.png?v=10" alt="Manager overview with decisions waiting, leave figures and a leave calendar"> | <img src="https://raw.githubusercontent.com/team-anomaly-ai/shetu-congress/main/docs/images/leave-during.png?v=10" alt="A leave page with the four-stage bridge and a change waiting for a decision"> |
 | **Interview and Role Map** | **A cover colleague's phone page** |
-| <img src="https://raw.githubusercontent.com/team-anomaly-ai/shetu-congress/main/docs/images/interview.png?v=10" alt="A Banglish interview beside the duties it found"> | <p align="center"><img src="https://raw.githubusercontent.com/team-anomaly-ai/shetu-congress/main/docs/images/cover-link.png?v=10" alt="Phone page listing a colleague's cover duty, with a question box and a change report" width="240"></p> |
+| <img src="https://raw.githubusercontent.com/team-anomaly-ai/shetu-congress/main/docs/images/interview.png?v=10" alt="A Banglish interview beside the duties it found"> | <p align="center"><img src="https://raw.githubusercontent.com/team-anomaly-ai/shetu-congress/main/docs/images/cover-link.png?v=11" alt="Phone page listing a colleague's cover duty, with a question box and a change report" width="240"></p> |
 
 All people, organizations and figures shown are invented.
 
