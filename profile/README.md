@@ -59,7 +59,7 @@ Five members study Computer Science and Engineering at United International Univ
 | Mohammad Mahadi Hasan | [HasanGMS0047](https://github.com/HasanGMS0047) |
 | Nazha Tarannum Roza | [NazhaTarannum](https://github.com/NazhaTarannum) |
 | Rowshonur Rahman Rizvy | [rizvy-7](https://github.com/rizvy-7) |
-| Ali Emam Shahriar (Austria) | [sabin324](https://github.com/sabin324) |
+| Ali Emam Shahriar | [sabin324](https://github.com/sabin324) |
 
 ---
 
