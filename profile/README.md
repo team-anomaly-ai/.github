@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://shetu-congress.vercel.app">
-    <img src="banner.png?v=2" alt="Shetu by Team_Anomaly. Map the job. Hold the role. Guard the return. A bridge with four stages: before leave, cover plan, during leave, at return." width="100%">
+    <img src="banner.png?v=3" alt="Shetu by Team_Anomaly. Map the job. Hold the role. Guard the return. A bridge with four stages: before leave, cover plan, during leave, at return." width="100%">
   </a>
 </p>
 
@@ -29,9 +29,9 @@ Every long leave raises two worries: will the work get done, and will the job st
 
 | Manager overview | The leave, stage by stage |
 |---|---|
-| <img src="https://raw.githubusercontent.com/team-anomaly-ai/shetu-congress/main/docs/images/overview.png?v=9" alt="Manager overview with decisions waiting, leave figures and a leave calendar"> | <img src="https://raw.githubusercontent.com/team-anomaly-ai/shetu-congress/main/docs/images/leave-during.png?v=9" alt="A leave page with the four-stage bridge and a change waiting for a decision"> |
+| <img src="https://raw.githubusercontent.com/team-anomaly-ai/shetu-congress/main/docs/images/overview.png?v=10" alt="Manager overview with decisions waiting, leave figures and a leave calendar"> | <img src="https://raw.githubusercontent.com/team-anomaly-ai/shetu-congress/main/docs/images/leave-during.png?v=10" alt="A leave page with the four-stage bridge and a change waiting for a decision"> |
 | **Interview and Role Map** | **A cover colleague's phone page** |
-| <img src="https://raw.githubusercontent.com/team-anomaly-ai/shetu-congress/main/docs/images/interview.png?v=9" alt="A Banglish interview beside the duties it found"> | <p align="center"><img src="https://raw.githubusercontent.com/team-anomaly-ai/shetu-congress/main/docs/images/cover-link.png?v=9" alt="Phone page listing a colleague's cover duty, with a question box and a change report" width="240"></p> |
+| <img src="https://raw.githubusercontent.com/team-anomaly-ai/shetu-congress/main/docs/images/interview.png?v=10" alt="A Banglish interview beside the duties it found"> | <p align="center"><img src="https://raw.githubusercontent.com/team-anomaly-ai/shetu-congress/main/docs/images/cover-link.png?v=10" alt="Phone page listing a colleague's cover duty, with a question box and a change report" width="240"></p> |
 
 All people, organizations and figures shown are invented.
 
